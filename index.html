@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Noticias</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+ <header class="site-header">
+    <nav class="top-nav">
+      <h1 class="brand">Nombre de la empresa</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Noticias</a></li>
+        <li><a href="admin.html">Admin</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="search-box">
+        <input id="search" type="text" placeholder="Buscar...">
+        <button id="btn-search" class="btn small">Search</button>
+      </div>
+    </nav>
+  </header>
+
+ <section class="noticias">
+  <article>
+    <h2>Noticia 1</h2>
+    <p>Descripción breve de la noticia 1.</p>
+    <img src="https://via.placeholder.com/400x200" alt="Noticia 1">
+    <a class="btn" href="https://www.eltiempo.com" target="_blank">Leer completa</a>
+  </article>
+
+  <article>
+    <h2>Noticia 2</h2>
+    <p>Descripción breve de la noticia 2.</p>
+    <img src="https://via.placeholder.com/400x200" alt="Noticia 2">
+    <a class="btn" href="https://www.elespectador.com" target="_blank">Leer completa</a>
+  </article>
+
+  <article>
+    <h2>Noticia 3</h2>
+    <p>Descripción breve de la noticia 3.</p>
+    <img src="https://via.placeholder.com/400x200" alt="Noticia 3">
+    <a class="btn" href="https://www.bbc.com" target="_blank">Leer completa</a>
+  </article>
+</section>
+
+    <section class="mt-5">
+      <h3>Otras páginas de noticias</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <h4>NACIONALES</h4>
+
+          <p>
+            <button class="btn btn-link" data-bs-toggle="collapse" data-bs-target="#bogota" aria-expanded="false" aria-controls="bogota">
+              Bogotá
+            </button>
+          </p>
+          <div class="collapse" id="bogota">
+            <ul>
+              <li><a href="#">El Tiempo</a></li>
+              <li><a href="#">El Espectador</a></li>
+            </ul>
+          </div>
+
+          <p>
+            <button class="btn btn-link" data-bs-toggle="collapse" data-bs-target="#neiva" aria-expanded="false" aria-controls="neiva">
+              Neiva
+            </button>
+          </p>
+          <div class="collapse" id="neiva">
+            <ul>
+              <li><a href="#">La Nación</a></li>
+              <li><a href="#">El Diario del Huila</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <h4>INTERNACIONALES</h4>
+
+          <p>
+            <button class="btn btn-link" data-bs-toggle="collapse" data-bs-target="#usa" aria-expanded="false" aria-controls="usa">
+              EE.UU
+            </button>
+          </p>
+          <div class="collapse" id="usa">
+            <ul>
+              <li><a href="#">The New York Times</a></li>
+              <li><a href="#">Los Angeles Times</a></li>
+            </ul>
+          </div>
+
+          <p>
+            <button class="btn btn-link" data-bs-toggle="collapse" data-bs-target="#argentina" aria-expanded="false" aria-controls="argentina">
+              Argentina
+            </button>
+          </p>
+          <div class="collapse" id="argentina">
+            <ul>
+              <li><a href="#">La Nación</a></li>
+              <li><a href="#">El Clarín</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap JS + Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Tu script -->
+  <script defer src="../js/script.js"></script>
+</body>
+</html>
